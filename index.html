@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071b2b">
+  <title>SiamFocus SEO Resources | คลังความรู้ SEO สำหรับธุรกิจไทย</title>
+  <meta name="description" content="คลังความรู้ SEO, WordPress, Technical SEO, AEO และ AI Search สำหรับธุรกิจไทย โดย SiamFocus">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="https://taam-siamfocus.github.io/siamfocus-seo-resources/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SiamFocus SEO Resources">
+  <meta property="og:description" content="คลังความรู้ SEO และการพัฒนาเว็บไซต์สำหรับธุรกิจไทย">
+  <meta property="og:url" content="https://taam-siamfocus.github.io/siamfocus-seo-resources/">
+  <style>
+    :root {
+      --bg: #071b2b; --panel: #10283a; --panel2: #123247; --text: #edf7fa;
+      --muted: #a9bfca; --teal: #20d3c2; --blue: #66b8ff; --line: rgba(255,255,255,.11);
+      --shadow: 0 18px 55px rgba(0,0,0,.22); --radius: 22px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0; color: var(--text); background:
+      radial-gradient(900px 500px at 90% -10%, rgba(32,211,194,.16), transparent 60%),
+      radial-gradient(700px 500px at -10% 15%, rgba(102,184,255,.12), transparent 60%), var(--bg);
+      font-family: Inter, "Noto Sans Thai", "Segoe UI", Tahoma, sans-serif; line-height: 1.75;
+    }
+    a { color: inherit; text-decoration: none; }
+    .wrap { width: min(1120px, calc(100% - 40px)); margin: auto; }
+    .topbar { border-bottom: 1px solid var(--line); background: rgba(7,27,43,.78); backdrop-filter: blur(14px); position: sticky; top: 0; z-index: 10; }
+    .nav { min-height: 72px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: -.3px; }
+    .logo { width: 39px; height: 39px; display: grid; place-items: center; border-radius: 12px; color: #06232c; font-weight: 900; background: linear-gradient(135deg,var(--teal),var(--blue)); box-shadow: 0 8px 25px rgba(32,211,194,.25); }
+    .brand small { display: block; color: var(--muted); font-size: 11px; font-weight: 500; letter-spacing: .8px; }
+    .navlinks { display: flex; align-items: center; gap: 25px; color: var(--muted); font-size: 14px; }
+    .navlinks a:hover, .textlink:hover { color: var(--teal); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 11px 17px; border-radius: 999px; font-weight: 750; font-size: 14px; background: linear-gradient(120deg,var(--teal),#69e4d7); color: #06232c; box-shadow: 0 9px 25px rgba(32,211,194,.18); transition: transform .2s, box-shadow .2s; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 13px 30px rgba(32,211,194,.28); }
+    .btn.outline { color: var(--text); background: transparent; border: 1px solid var(--line); box-shadow: none; }
+    .hero { padding: 86px 0 68px; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px; border: 1px solid rgba(32,211,194,.28); background: rgba(32,211,194,.08); color: var(--teal); border-radius: 99px; font-size: 12px; font-weight: 800; letter-spacing: .5px; }
+    h1 { max-width: 800px; margin: 22px 0 16px; font-size: clamp(38px,6vw,66px); line-height: 1.12; letter-spacing: -2px; }
+    h1 span { background: linear-gradient(100deg,var(--teal),var(--blue)); color: transparent; background-clip: text; }
+    .hero p { max-width: 690px; margin: 0; color: var(--muted); font-size: 18px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 29px; }
+    .hero-note { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 18px; color: var(--muted); font-size: 13px; }
+    .hero-note span::before { content: "✓"; color: var(--teal); margin-right: 7px; font-weight: 900; }
+    .section { padding: 48px 0; }
+    .section-head { display: flex; justify-content: space-between; align-items: end; gap: 24px; margin-bottom: 24px; }
+    .kicker { color: var(--teal); text-transform: uppercase; letter-spacing: 1.8px; font-size: 11px; font-weight: 850; }
+    h2 { margin: 5px 0 0; font-size: clamp(26px,4vw,36px); letter-spacing: -.8px; line-height: 1.25; }
+    .section-head p { max-width: 440px; color: var(--muted); margin: 0; font-size: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 16px; }
+    .card { position: relative; padding: 25px; border: 1px solid var(--line); border-radius: var(--radius); background: linear-gradient(145deg,rgba(18,50,71,.92),rgba(16,40,58,.88)); box-shadow: var(--shadow); overflow: hidden; transition: transform .22s,border-color .22s; }
+    .card:hover { transform: translateY(-4px); border-color: rgba(32,211,194,.45); }
+    .card-top { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .icon { width: 47px; height: 47px; display: grid; place-items: center; border-radius: 14px; background: rgba(32,211,194,.11); color: var(--teal); font-size: 22px; }
+    .tag { padding: 4px 9px; border: 1px solid var(--line); border-radius: 99px; color: var(--muted); font-size: 11px; }
+    .card h3 { margin: 18px 0 7px; font-size: 19px; }
+    .card p { min-height: 52px; margin: 0; color: var(--muted); font-size: 14px; }
+    .card a { display: inline-flex; align-items: center; gap: 8px; margin-top: 17px; color: var(--teal); font-size: 13px; font-weight: 800; }
+    .resource-band { display: grid; grid-template-columns: 1.1fr .9fr; gap: 22px; align-items: center; padding: 32px; border: 1px solid rgba(32,211,194,.22); border-radius: var(--radius); background: linear-gradient(120deg,rgba(32,211,194,.12),rgba(102,184,255,.07)); }
+    .resource-band p { color: var(--muted); margin: 10px 0 0; }
+    .resource-links { display: grid; gap: 10px; }
+    .resource-links a { display: flex; justify-content: space-between; gap: 12px; padding: 12px 15px; border: 1px solid var(--line); border-radius: 12px; background: rgba(7,27,43,.35); font-size: 13px; }
+    .resource-links a:hover { border-color: var(--teal); }
+    .resource-links span:last-child { color: var(--teal); }
+    .about { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+    .about-box { padding: 27px; border: 1px solid var(--line); border-radius: var(--radius); background: rgba(16,40,58,.7); }
+    .about-box p { color: var(--muted); margin-bottom: 0; }
+    .principles { display: grid; gap: 12px; }
+    .principle { display: flex; gap: 12px; color: var(--muted); font-size: 14px; }
+    .principle b { color: var(--teal); }
+    footer { margin-top: 55px; padding: 30px 0; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+    .footer-inner { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 15px; }
+    .footer-inner a { color: var(--teal); }
+    .backtop { position: fixed; right: 20px; bottom: 20px; width: 43px; height: 43px; border: 1px solid var(--line); border-radius: 50%; background: var(--panel2); color: var(--teal); cursor: pointer; display: none; font-size: 18px; }
+    .backtop.show { display: block; }
+    @media(max-width:760px) {
+      .navlinks { display: none; } .hero { padding: 60px 0 45px; } .grid,.about,.resource-band { grid-template-columns: 1fr; }
+      .section-head { display: block; } .section-head p { margin-top: 12px; } .card p { min-height: 0; }
+      h1 { letter-spacing: -1.2px; } .resource-band { padding: 23px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="SiamFocus SEO Resources">
+        <span class="logo">SF</span>
+        <span>SIAMFOCUS <small>SEO RESOURCES</small></span>
+      </a>
+      <nav class="navlinks" aria-label="เมนูหลัก">
+        <a href="#knowledge">คลังความรู้</a>
+        <a href="#resources">แหล่งข้อมูล</a>
+        <a href="#about">เกี่ยวกับเรา</a>
+      </nav>
+      <a class="btn" href="https://www.siamfocus.com/" target="_blank" rel="noopener">SiamFocus.com ↗</a>
+    </div>
+  </div>
+
+  <main id="home">
+    <section class="hero wrap">
+      <span class="eyebrow">✦ PRACTICAL SEO KNOWLEDGE</span>
+      <h1>ความรู้ SEO ที่ดี<br><span>เปลี่ยนเว็บไซต์ให้เติบโต</span></h1>
+      <p>คลังความรู้ด้าน SEO, WordPress, Technical SEO และ AEO สำหรับเจ้าของธุรกิจ นักพัฒนาเว็บไซต์ และนักการตลาด ที่ต้องการพัฒนาเว็บไซต์จากพื้นฐานอย่างมีหลักการ</p>
+      <div class="hero-actions">
+        <a class="btn" href="#knowledge">สำรวจบทความ ↓</a>
+        <a class="btn outline" href="https://www.siamfocus.com/" target="_blank" rel="noopener">รู้จัก SiamFocus</a>
+      </div>
+      <div class="hero-note">
+        <span>เนื้อหาเพื่อการนำไปใช้จริง</span>
+        <span>อ้างอิงเอกสารที่ตรวจสอบได้</span>
+        <span>เหมาะสำหรับธุรกิจ SME</span>
+      </div>
+    </section>
+
+    <section class="section wrap" id="knowledge">
+      <div class="section-head">
+        <div><div class="kicker">Knowledge library</div><h2>คลังความรู้ SEO</h2></div>
+        <p>เลือกอ่านคู่มือที่ต้องการ แล้วนำแนวทางไปตรวจสอบและปรับใช้กับเว็บไซต์ของคุณ</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-top"><span class="icon">⌕</span><span class="tag">SEO FUNDAMENTALS</span></div>
+          <h3>SEO สำหรับธุรกิจ SME</h3>
+          <p>เริ่มต้นจาก Search Intent การวาง Keyword การสร้างหน้าเนื้อหา และการวัดผล SEO อย่างเป็นระบบ</p>
+          <a href="https://github.com/taam-siamfocus/siamfocus-seo-resources/blob/main/guides/seo-basics-for-sme-th.md" target="_blank" rel="noopener">อ่านคู่มือ <span>→</span></a>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="icon">⚙</span><span class="tag">TECHNICAL SEO</span></div>
+          <h3>Technical SEO Checklist</h3>
+          <p>รายการตรวจสอบ Indexing, Sitemap, Canonical, Mobile Experience, Structured Data และ Search Console</p>
+          <a href="https://github.com/taam-siamfocus/siamfocus-seo-resources/blob/main/guides/technical-seo-checklist-th.md" target="_blank" rel="noopener">อ่าน Checklist <span>→</span></a>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="icon">▣</span><span class="tag">WORDPRESS</span></div>
+          <h3>แนวทาง SEO สำหรับ WordPress</h3>
+          <p>ตั้งค่าพื้นฐาน โครงสร้างเนื้อหา ปลั๊กอิน SEO ความเร็วเว็บไซต์ และการตรวจสอบหลังเผยแพร่</p>
+          <a href="https://github.com/taam-siamfocus/siamfocus-seo-resources/blob/main/guides/wordpress-seo-th.md" target="_blank" rel="noopener">อ่านคู่มือ <span>→</span></a>
+        </article>
+        <article class="card">
+          <div class="card-top"><span class="icon">✧</span><span class="tag">AEO & AI SEARCH</span></div>
+          <h3>AEO และ AI Search</h3>
+          <p>จัดโครงสร้างคำตอบให้ชัดเจน ใช้แหล่งอ้างอิง และเตรียมเนื้อหาให้เป็นประโยชน์ต่อทั้งคนและระบบค้นหา</p>
+          <a href="https://github.com/taam-siamfocus/siamfocus-seo-resources/blob/main/guides/aeo-and-ai-search-th.md" target="_blank" rel="noopener">อ่านคู่มือ <span>→</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="resources">
+      <div class="resource-band">
+        <div>
+          <div class="kicker">Useful resources</div>
+          <h2>เครื่องมือและแหล่งอ้างอิง</h2>
+          <p>เริ่มจากเอกสารทางการและข้อมูลที่ตรวจสอบได้ เพื่อวางแผน SEO อย่างมีเหตุผล ไม่ยึดติดกับเทคนิคระยะสั้น</p>
+        </div>
+        <div class="resource-links">
+          <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" target="_blank" rel="noopener"><span>Google SEO Starter Guide</span><span>↗</span></a>
+          <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener"><span>Google Spam Policies</span><span>↗</span></a>
+          <a href="https://search.google.com/search-console/about" target="_blank" rel="noopener"><span>Google Search Console</span><span>↗</span></a>
+          <a href="https://github.com/taam-siamfocus/siamfocus-seo-resources" target="_blank" rel="noopener"><span>ดู Source Code บน GitHub</span><span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="about">
+      <div class="section-head">
+        <div><div class="kicker">About this project</div><h2>แบ่งปันความรู้ โดย SiamFocus</h2></div>
+      </div>
+      <div class="about">
+        <div class="about-box">
+          <h3>เว็บไซต์และการตลาดออนไลน์</h3>
+          <p>SiamFocus ให้บริการพัฒนาเว็บไซต์และการตลาดออนไลน์ เนื้อหาในคลังนี้จัดทำขึ้นเพื่อแบ่งปันแนวทางด้าน SEO และการพัฒนาเว็บไซต์สำหรับธุรกิจไทย</p>
+          <p><a class="textlink" href="https://www.siamfocus.com/" target="_blank" rel="noopener">เยี่ยมชม SiamFocus.com →</a></p>
+        </div>
+        <div class="about-box">
+          <h3>หลักการของเนื้อหา</h3>
+          <div class="principles">
+            <div class="principle"><b>01</b><span>ให้ความสำคัญกับผู้อ่านและประโยชน์ที่นำไปใช้ได้จริง</span></div>
+            <div class="principle"><b>02</b><span>อ้างอิงเอกสารและแหล่งข้อมูลที่ตรวจสอบได้</span></div>
+            <div class="principle"><b>03</b><span>ไม่รับประกันอันดับหรือผลลัพธ์ SEO ที่ควบคุมไม่ได้</span></div>
+            <div class="principle"><b>04</b><span>ปรับปรุงเนื้อหาเมื่อข้อมูลหรือแนวทางเปลี่ยนแปลง</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>© <span id="year">2026</span> SiamFocus SEO Resources. Knowledge for better websites.</span>
+      <span><a href="https://www.siamfocus.com/" target="_blank" rel="noopener">SiamFocus.com</a> · <a href="https://github.com/taam-siamfocus/siamfocus-seo-resources" target="_blank" rel="noopener">GitHub</a></span>
+    </div>
+  </footer>
+  <button class="backtop" id="backtop" aria-label="กลับขึ้นด้านบน">↑</button>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const backtop = document.getElementById('backtop');
+    window.addEventListener('scroll', () => backtop.classList.toggle('show', window.scrollY > 500), { passive: true });
+    backtop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  </script>
+</body>
+</html>

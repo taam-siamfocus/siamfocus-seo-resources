@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://taam-siamfocus.github.io/siamfocus-seo-resources/sitemap.xml
